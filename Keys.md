@@ -58,7 +58,7 @@ Reservas
 `Evento:id_evento:channel:id_channel:session:id_session:TicketType:XXX:Date:XXX` `[hour:quantity]`
 
 #### Total amount por evento
-`Organizer:1:Event:1:TotalAmount``
+`Organizer:1:Event:1:TotalAmount`
 
 #### Amount por canales/fechas
 `Organizer:1:Event:1:Channel:1:Date:XXXX:TotalAmount`
