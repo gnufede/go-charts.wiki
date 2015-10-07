@@ -60,6 +60,9 @@ Reservas
 #### Total amount por evento
 `Organizer:1:Event:1:TotalAmount`
 
+### Total quantity por evento
+`Organizer:1:Event:1:TotalQuantity`
+
 #### Amount por canales/fechas
 `Organizer:1:Event:1:Channel:1:Date:XXXX:TotalAmount`
 
